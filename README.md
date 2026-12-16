@@ -71,7 +71,3 @@ https://safe-guard-agent.streamlit.app/
 ## 👩‍💻 Author
 
 **Sonal**, B.E. AI & ML, BMS College of Engineering
-
-## 📄 License
-
-This project is licensed under the MIT License.
